@@ -44,7 +44,7 @@
 - Optionally send the messages to the owners of the affected actor, regardless of role
 - Aura effects from Chris's Premades are not sent to chat, since they are added and removed as tokens move
 
-![Effects to Chat](https://www.dfreds-modules.com/assets/images/showcase-c218a719ab9eb4fb3ef4d6396828cde0.png)
+![Effects to Chat](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/effects-to-chat/img/effects-to-chat.gif)
 
 ## Getting Started
 
