@@ -1,7 +1,7 @@
 {
     "id": "dfreds-effects-to-chat",
     "title": "DFreds Effects to Chat",
-    "description": "A FoundryVTT module that sends added and removed effects to the chat.",
+    "description": "A Foundry VTT module that sends added and removed effects to chat.",
     "version": "1.0.0",
     "compatibility": {
         "minimum": 14,

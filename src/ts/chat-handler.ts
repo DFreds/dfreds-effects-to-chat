@@ -71,7 +71,8 @@ class ChatHandler {
         isCreate: boolean;
     }): Promise<string> {
         const effectName = game.i18n.localize(effect.name);
-        let message = `<div class="effects-chat-header"><strong>${effectName}</strong> - ${reason} ${actorName}</div>`;
+        const action = game.i18n.localize("EffectsToChat.HeaderAction", { reason, actor: actorName });
+        let message = `<div class="effects-chat-header"><strong>${effectName}</strong> - ${action}</div>`;
         if (
             this.#settings.showEffectDescription === "onAddOrRemove" ||
             (this.#settings.showEffectDescription === "onAddOnly" && isCreate)
